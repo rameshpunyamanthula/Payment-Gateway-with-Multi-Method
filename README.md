@@ -184,3 +184,6 @@ text
 🏗️ **[View System Architecture](./ARCHITECTURE.md)**
 
 💾 **[View Database Schema](./DATABASE.md)**
+=======
+# Payment-Gateway-with-Multi-Method
+>>>>>>> 52b665980900123c54b302fc9765c7f409d7237d
